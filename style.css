@@ -1,10 +1,15 @@
-.pimg1, .pimg2, .pimg3 {
-  position: relative;
-  opacity: 0.70;
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+.pimg1,
+.pimg2,
+.pimg3,
+.pimg4,
+.pimg5,
+.pimg6 {
+    position: relative;
+    opacity: 0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 .pimg1 {
@@ -22,9 +27,25 @@
     min-height: 400px;
 }
 
+.pimg4 {
+    background-image: url(image4.jpg);
+    min-height: 400px;
+}
+
+.pimg5 {
+    background-image: url(image5.jpg);
+    min-height: 400px;
+}
+
+.pimg6 {
+    background-image: url(image6.jpg);
+    min-height: 400px;
+}
+
 .section {
     text-align: center;
     padding: 50px 80px;
+    min-height: 200px;
 }
 
 .section-light {
@@ -33,7 +54,7 @@
 }
 
 .section-dark {
-    backgroud-color: #282e34;
+    background-color: #282e34;
     color: #ddd;
 }
 
@@ -59,7 +80,13 @@
 }
 
 @media(max-width: 568px) {
-    .pimg1 .pimg2 .pimg3{
+
+    .pimg1,
+    .pimg2,
+    .pimg3,
+    .pimg4,
+    .pimg5,
+    .pimg6 {
         background-attachment: scroll;
     }
 }
